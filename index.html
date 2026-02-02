@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+
+     <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffedf1;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        form{
+            background-color: #fddbe3;
+            padding: 25px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .form-control{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #f1afbd;
+        }
+
+        button{
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background: #f1afbd;
+            color:#ffedf1;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #budget{
+            margin-top: 15px;
+            font-weight: bold;
+            text-align: center;
+            color: #f1afbd;
+        }
+
+        .container{
+            background-color: #fddbe3;
+            padding: 25px;
+            border-radius: 10px;
+            width: auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .h1 {
+            text-align: center;
+            color:#5e3d44
+        }
+
+        .brand {
+            background-color: #fddbe3;
+            text-decoration-color:#5e3d44
+            text-align: center;
+            padding: 25px;
+            border-radius: 10px;
+            width: 400px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="container">
+        <h1 class="h1">hey kid.. want a gaming laptop?
+            <br>
+            <br>
+            enter your budget and we'll work something out...
+        </h1>
+    
+        <input type="number" id="ruby1" class="form-control">
+    </div>
+
+    <br>
+
+   <button type="button" class="btn btn-success" onclick="discount()"> Brands & Discounts </button>
+   <br>
+   <br>
+   <div class="brand"> Acer </div>
+   <br>
+   <div class="brand"> Lenovo </div>
+   <br>
+   <div class="brand"> Gigabyte </div>
+   <br>
+   <button type="button" class="btn btn-success" onclick="plus()"> Store Location </button>
+  <br>
+   <br>
+   <div class="brand"> Pampanga </div>
+   <br>
+   <div class="brand"> Cavite </div>
+   <br>
+   <div class="brand"> Zootopia </div>
+   <br>
+   
+     <div id="budget"> you are eligible for.. </div>
+
+    
+
+<script>
+    function discount() {
+        let budget = document.getElementById("ruby1").value;
+        let discount = budget *0.20;
+
+        document.getElementById("budget").innerHTML = "you are eligible for.." + discount;
+    }
+    
+
+
+</script>
+</body>
+</html>
